@@ -1,17 +1,15 @@
-LIST DLA CIEBIE – Version 4: Jugendstil-Typografie
+LIST DLA CIEBIE – VERSION 5 (EINGANGSSEITE)
 
-Enthalten:
-- index.html: fast weißes Papier, schwarze Linien/Ornamente, Ferdinand 1892 für Titel und Kapitelüberschriften, Elite 1884 für Akzente.
-- editor.html: Schriftart-Auswahl um Ferdinand 1892, Elite 1884, Cormorant Garamond, Avenir Next und Nunito Sans ergänzt.
+Enthaelt:
+- index.html: neue schwarze Eingangsseite mit dem bestaetigten Linolschnittmotiv; der Briefbereich bleibt hell.
+- editor.html: Briefwerkstatt aus Version 4, unveraendert.
+- eingangsseite-linolschnitt.png: neues Motiv fuer die Eingangsseite.
 
-Einbau:
-1. Lade index.html und editor.html aus diesem ZIP in dein GitHub-Repository und ersetze die vorhandenen Dateien.
-2. Behalte linocut-wolves.png und letter.enc.json unverändert.
-3. Öffne editor.html lokal und prüfe die Schriftarten zunächst mit einem Testbrief.
+So aktualisierst du GitHub:
+1. Im Repository die Dateien index.html und editor.html durch die Dateien aus diesem Paket ersetzen.
+2. Die Datei eingangsseite-linolschnitt.png neu hochladen.
+3. letter.enc.json NICHT loeschen oder ersetzen. Sie enthaelt deinen verschluesselten Brief.
+4. linocut-wolves.png kann im Repository bleiben; die neue index.html verwendet stattdessen eingangsseite-linolschnitt.png.
+5. Nach erfolgreichem GitHub-Pages-Deployment die Website mit ?v=5 neu laden.
 
-Wichtige Hinweise:
-- Ferdinand 1892 und Elite 1884 werden aktuell über die Webfont-Dateien des Font-Revival-GitHub-Projekts geladen. Dafür benötigt der Browser eine Internetverbindung.
-- Die Sammlung nennt für ihre Schriften MIT oder SIL OFL 1.1; siehe https://font-revival.com/ und https://github.com/fontrevival/font-revival.
-- Die Font-Dateien enthalten nicht zwingend alle deutschen/polnischen Akzentzeichen; einzelne Zeichen können auf eine Ersatzschrift zurückfallen. Bitte vor dem echten Brief mit „für“, „Grüße“ und „Łódź“ testen.
-- Cormorant Garamond und Avenir Next sind in dieser Fassung noch nicht als Webfont-Dateien eingebettet. Wenn sie auf dem jeweiligen Gerät nicht installiert sind, wird eine Ersatzschrift verwendet.
-- Diese Version ändert nur Gestaltung und Editor-Auswahl. Der bestehende Testbrief bleibt erhalten.
+Hinweis: Der Passwortschutz und die clientseitige AES-GCM-Entschluesselung bleiben wie in Version 4. GitHub Pages selbst ist weiterhin oeffentlich; geheim bleibt der Inhalt der verschluesselten Briefdatei, solange das Passwort geheim bleibt.
