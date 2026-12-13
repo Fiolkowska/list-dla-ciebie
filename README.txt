@@ -1,15 +1,11 @@
-LIST DLA CIEBIE – VERSION 5 (EINGANGSSEITE)
+LIST DLA CIEBIE – VERSION 6: KAPITELGESTALTUNG
 
-Enthaelt:
-- index.html: neue schwarze Eingangsseite mit dem bestaetigten Linolschnittmotiv; der Briefbereich bleibt hell.
-- editor.html: Briefwerkstatt aus Version 4, unveraendert.
-- eingangsseite-linolschnitt.png: neues Motiv fuer die Eingangsseite.
+Neu: Buchseiten-Mischlayout, eigenes Inhaltsverzeichnis und wechselnde dezente geometrische Trenner. Die Eingangsseite bleibt unverändert. Die Passwort- und Entschlüsselungslogik wurde aus Version 5 übernommen.
 
-So aktualisierst du GitHub:
-1. Im Repository die Dateien index.html und editor.html durch die Dateien aus diesem Paket ersetzen.
-2. Die Datei eingangsseite-linolschnitt.png neu hochladen.
-3. letter.enc.json NICHT loeschen oder ersetzen. Sie enthaelt deinen verschluesselten Brief.
-4. linocut-wolves.png kann im Repository bleiben; die neue index.html verwendet stattdessen eingangsseite-linolschnitt.png.
-5. Nach erfolgreichem GitHub-Pages-Deployment die Website mit ?v=5 neu laden.
+GitHub-Update:
+1. index.html und editor.html hochladen/ersetzen.
+2. eingangsseite-linolschnitt.png behalten bzw. ebenfalls im Repository lassen.
+3. letter.enc.json NICHT ersetzen oder löschen.
+4. Nach erfolgreichem Deployment Website mit ?v=6 neu laden.
 
-Hinweis: Der Passwortschutz und die clientseitige AES-GCM-Entschluesselung bleiben wie in Version 4. GitHub Pages selbst ist weiterhin oeffentlich; geheim bleibt der Inhalt der verschluesselten Briefdatei, solange das Passwort geheim bleibt.
+Hinweis: Die Editor-Datei bleibt in dieser Zwischenversion unverändert. Als Nächstes erweitern wir Bild- und Musikfunktionen. Erst mit dem vorhandenen Testbrief prüfen.
